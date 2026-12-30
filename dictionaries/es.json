@@ -10,7 +10,6 @@
   "footer": {
     "menu": "Menú",
     "elsewhere": "En otros lados",
-    "address": "Cl. 7 Este",
     "phone": "Teléfono",
     "legal": {
       "privacy": "privacidad",
@@ -19,7 +18,7 @@
   },
   "preloader": {
     "based_in": "Basado en",
-    "location": "Ipiales, Colombia",
+    "location": "Colombia",
     "system": "Sistema",
     "ready": "Listo",
     "digital": "Experiencia",
@@ -45,7 +44,7 @@
         "requirements": {
           "number": "01",
           "title": "Requerimientos",
-          "description": "Nos sentamos con usted — en Ipiales, por video, donde sea — para entender el problema de negocio real antes de escribir una línea."
+          "description": "Nos sentamos con usted — en persona, por video, donde sea — para entender el problema de negocio real antes de escribir una línea."
         },
         "design": {
           "number": "02",
@@ -248,7 +247,7 @@
       "sections": [
         {
           "heading": "Quiénes somos",
-          "body": "Buildroot es un estudio de desarrollo de software con sede en Ipiales, Nariño, Colombia. Para cualquier asunto relacionado con sus datos, escríbanos a info@buildroot.co y le respondemos nosotros mismos."
+          "body": "Buildroot es un estudio de desarrollo de software con sede en Colombia. Para cualquier asunto relacionado con sus datos, escríbanos a info@buildroot.co y le respondemos nosotros mismos."
         },
         {
           "heading": "Qué recogemos",

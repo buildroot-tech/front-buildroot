@@ -59,7 +59,6 @@ export const PROJECTS: readonly Project[] = [
         "A prepaid \"ticket book\" system — common in Colombian workplace cafeterias — built in as a first-class payment method, not bolted on",
       ],
     },
-    demoUrl: "https://plaet.cloud",
   },
   {
     id: "edusur-educational",
@@ -94,7 +93,7 @@ export const PROJECTS: readonly Project[] = [
     category: "Web Apps",
     featured: true,
     summary:
-      "A mobile-fast prospective-student site for a tutoring academy in Ipiales, built around one WhatsApp button as the way in.",
+      "A mobile-fast prospective-student site for a tutoring academy in Colombia, built around one WhatsApp button as the way in.",
     description:
       "The first thing a prospective student or family sees, rebuilt: a fast, mobile-first site carrying a video tour and real student results, with WhatsApp as the one way to reach out.",
     tags: ["Astro 7", "Tailwind 4", "GSAP"],
@@ -112,7 +111,7 @@ export const PROJECTS: readonly Project[] = [
       challenge:
         "A tutoring academy's real pitch is its results, but a page that makes a prospective family wait to see them doesn't get a second visit. EDUSUR needed a mobile-fast site that could carry a video tour, live testimonials and animated achievement counters without any of it slowing the page down.",
       solution:
-        "Built the page to load fast on a phone first, then layered in the persuasion: an embedded video tour of the school, a rotating set of real student testimonials, and achievement counters that animate into view — all pointing at one WhatsApp button as the single call to action, matching how families in Ipiales actually reach out.",
+        "Built the page to load fast on a phone first, then layered in the persuasion: an embedded video tour of the school, a rotating set of real student testimonials, and achievement counters that animate into view — all pointing at one WhatsApp button as the single call to action, matching how families there actually reach out.",
       results: [
         "89/100 Lighthouse performance score on mobile",
         "Loads in under two seconds on a real mobile connection, with a stable layout — 0.037 cumulative layout shift",
@@ -177,7 +176,7 @@ export const PROJECTS: readonly Project[] = [
     summary:
       "A law firm's real estate marketplace with built-in legal verification — listings a firm can actually stand behind.",
     description:
-      "A property marketplace and legal-services site for a family law firm in Ipiales — rentals, sales and anticres listings that carry the firm's own verification, not just an open board anyone can post to.",
+      "A property marketplace and legal-services site for a family law firm in Colombia — rentals, sales and anticres listings that carry the firm's own verification, not just an open board anyone can post to.",
     tags: [
       "Next.js 16",
       "TypeScript",
@@ -380,7 +379,7 @@ const PROJECTS_ES: Readonly<Record<string, TranslatableFields>> = {
       { label: "Carga de contenido principal", value: "~1.7s (móvil)" },
     ],
     summary:
-      "Un sitio rápido en celular para una academia de preparación en Ipiales, construido alrededor de un solo botón de WhatsApp como puerta de entrada.",
+      "Un sitio rápido en celular para una academia de preparación en Colombia, construido alrededor de un solo botón de WhatsApp como puerta de entrada.",
     description:
       "Lo primero que ve un futuro estudiante o su familia, rediseñado: un sitio rápido en celular con un video del recorrido y resultados reales de estudiantes, con WhatsApp como el único camino para escribir.",
     highlights: [
@@ -392,7 +391,7 @@ const PROJECTS_ES: Readonly<Record<string, TranslatableFields>> = {
       challenge:
         "El verdadero argumento de venta de una academia son sus resultados, pero una página que hace esperar a una familia para verlos no consigue una segunda visita. Edusur necesitaba un sitio rápido en celular que pudiera mostrar un video del recorrido, testimonios reales y contadores de logros animados, sin que nada de eso hiciera más lenta la página.",
       solution:
-        "Se construyó la página para que cargue rápido en celular primero, y encima se fue agregando lo persuasivo: un video del recorrido por la institución, un carrusel de testimonios reales de estudiantes, y contadores de logros que se animan al aparecer — todo apuntando a un solo botón de WhatsApp como único llamado a la acción, tal como la gente en Ipiales realmente escribe.",
+        "Se construyó la página para que cargue rápido en celular primero, y encima se fue agregando lo persuasivo: un video del recorrido por la institución, un carrusel de testimonios reales de estudiantes, y contadores de logros que se animan al aparecer — todo apuntando a un solo botón de WhatsApp como único llamado a la acción, tal como la gente realmente escribe.",
       results: [
         "89/100 de rendimiento en Lighthouse en móvil",
         "Carga en menos de dos segundos en una conexión móvil real, con un diseño estable — 0.037 de CLS",
@@ -574,7 +573,7 @@ const PROJECTS_ES: Readonly<Record<string, TranslatableFields>> = {
     summary:
       "El mercado inmobiliario de una firma legal, con verificación jurídica integrada — publicaciones que la firma realmente puede respaldar.",
     description:
-      "Un mercado de propiedades y sitio de servicios legales para una consultora jurídica familiar en Ipiales — arriendos, ventas y anticresis que llevan la verificación de la firma, no solo una cartelera abierta donde cualquiera publica.",
+      "Un mercado de propiedades y sitio de servicios legales para una consultora jurídica familiar en Colombia — arriendos, ventas y anticresis que llevan la verificación de la firma, no solo una cartelera abierta donde cualquiera publica.",
     highlights: [
       "Mercado Inmobiliario",
       "Bilingüe (ES/EN)",

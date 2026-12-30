@@ -24,10 +24,7 @@ const socialLinks = [
 ];
 
 const contactInfo = {
-  address: "Cl.7 Este",
-  city: "Ipiales",
   country: "Colombia",
-  zip: "524060",
   // Derived from siteConfig so the footer and the Organization JSON-LD
   // can't drift apart — strip the "+57 " prefix for the display grid.
   phone: siteConfig.phone.replace(/^\+57\s*/, ""),
@@ -249,22 +246,7 @@ export function Footer({ dict }: FooterProps): React.ReactElement {
           {/* Main Info Box - Right aligned */}
           <div className="w-full bg-[var(--bg-primary)] flex-1 overflow-hidden">
             <div className="w-full flex flex-col gap-0 items-end">
-              {/* Row 1: Address, Street, Zip */}
-              <div className="flex flex-wrap items-end justify-end w-full py-[clamp(0.1rem,0.3vw,0.4rem)] gap-2 md:gap-3">
-                <span className="font-serif font-light text-[var(--text-primary)] text-[clamp(0.95rem,4.2vw,5rem)] md:text-[clamp(1.5rem,3.8vw,5rem)] leading-[0.85] tracking-tighter whitespace-nowrap shrink-0">
-                  {dict?.footer?.address || contactInfo.address}
-                </span>
-
-                <span className="font-serif font-light text-[var(--text-primary)] text-[clamp(0.95rem,4.2vw,5rem)] md:text-[clamp(1.5rem,3.8vw,5rem)] leading-[0.85] tracking-tighter whitespace-nowrap shrink-0">
-                  Av. Panamericana
-                </span>
-
-                <span className="font-serif font-light text-[var(--text-primary)] text-[clamp(0.95rem,4.2vw,5rem)] md:text-[clamp(1.5rem,3.8vw,5rem)] leading-[0.85] tracking-tighter whitespace-nowrap shrink-0">
-                  524060
-                </span>
-              </div>
-
-              {/* Row 2: Icons, City, Coordinates, Country */}
+              {/* Row 1: Icons, Coordinates, Country */}
               <div className="flex flex-wrap items-end justify-end w-full py-[clamp(0.1rem,0.3vw,0.4rem)] gap-2 md:gap-3">
                 <div className="flex items-end gap-0.5 md:gap-1 shrink-0">
                   <svg
@@ -300,9 +282,6 @@ export function Footer({ dict }: FooterProps): React.ReactElement {
                 </div>
 
                 <div className="flex items-center gap-1 md:gap-2 shrink-0">
-                  <span className="font-serif font-light text-[var(--text-primary)] text-[clamp(0.95rem,4.2vw,5rem)] md:text-[clamp(1.5rem,3.8vw,5rem)] leading-[0.85] tracking-tighter whitespace-nowrap">
-                    {contactInfo.city}
-                  </span>
                   <svg
                     viewBox="0 0 24 24"
                     fill="none"
@@ -354,7 +333,7 @@ export function Footer({ dict }: FooterProps): React.ReactElement {
                 </span>
               </div>
 
-              {/* Row 3: Phone, Grid */}
+              {/* Row 2: Phone, Grid */}
               <div className="flex flex-wrap items-center justify-end w-full py-[clamp(0.1rem,0.3vw,0.4rem)] gap-2 md:gap-3">
                 <span className="font-serif font-light text-[var(--text-primary)] text-[clamp(0.95rem,4.2vw,5rem)] md:text-[clamp(1.5rem,3.8vw,5rem)] leading-[0.85] tracking-tighter shrink-0">
                   {dict?.footer?.phone || "Phone"}

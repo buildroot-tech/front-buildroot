@@ -10,7 +10,6 @@
   "footer": {
     "menu": "Menu",
     "elsewhere": "Elsewhere",
-    "address": "7th St. East",
     "phone": "Phone",
     "legal": {
       "privacy": "privacy",
@@ -19,7 +18,7 @@
   },
   "preloader": {
     "based_in": "Based in",
-    "location": "Ipiales, Colombia",
+    "location": "Colombia",
     "system": "System",
     "ready": "Ready",
     "digital": "Digital",
@@ -45,7 +44,7 @@
         "requirements": {
           "number": "01",
           "title": "Requirements",
-          "description": "We sit down with you — in Ipiales, over video, wherever — to understand the actual business problem before writing anything."
+          "description": "We sit down with you — in person, over video, wherever — to understand the actual business problem before writing anything."
         },
         "design": {
           "number": "02",
@@ -248,7 +247,7 @@
       "sections": [
         {
           "heading": "Who we are",
-          "body": "Buildroot is a software development studio based in Ipiales, Nariño, Colombia. For anything concerning your data, write to info@buildroot.co and we'll answer ourselves."
+          "body": "Buildroot is a software development studio based in Colombia. For anything concerning your data, write to info@buildroot.co and we'll answer ourselves."
         },
         {
           "heading": "What we collect",

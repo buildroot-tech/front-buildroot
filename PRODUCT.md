@@ -8,23 +8,23 @@ web
 
 ## Users
 
-PyMEs de la región de Nariño (Colombia) y sur de Ecuador (Carchi, Imbabura). Negocios que necesitan presencia digital, sistemas internos, o migración de software legado. Toman decisiones de tecnología con presupuesto limitado y necesitan un equipo que hable sin jargon y cumpla lo prometido.
+PyMEs de toda Colombia. Negocios que necesitan presencia digital, sistemas internos, o migración de software legado. Toman decisiones de tecnología con presupuesto limitado y necesitan un equipo que hable sin jargon y cumpla lo prometido.
 
 ## Product Purpose
 
-Sitio marketing de buildroot_, un estudio de software deliberadamente pequeño en Ipiales, Colombia. El sitio existe para convertir visitantes en clientes: demostrar capacidad, generar confianza, y facilitar el primer contacto. El éxito es que un prospecto lea el sitio, entienda qué hacemos y dónde estamos, y escriba.
+Sitio marketing de buildroot_, un estudio de software deliberadamente pequeño en Colombia. El sitio existe para convertir visitantes en clientes: demostrar capacidad, generar confianza, y facilitar el primer contacto. El éxito es que un prospecto lea el sitio, entienda qué hacemos, y escriba.
 
 ## Positioning
 
-Acceso directo al que codea — sin intermediarios, sin account managers. El que responde el mensaje es el que escribió el código. Combinado con presencia regional cross-border (Colombia + Ecuador) y un enfoque brutalist de alto rendimiento que no depende de frameworks pesados innecesarios. Un estudio deliberadamente pequeño que toma pocos clientes para poder estar detrás de cada proyecto de principio a fin.
+Acceso directo al que codea — sin intermediarios, sin account managers. El que responde el mensaje es el que escribió el código. Combinado con cobertura en toda Colombia y un enfoque brutalist de alto rendimiento que no depende de frameworks pesados innecesarios. Un estudio deliberadamente pequeño que toma pocos clientes para poder estar detrás de cada proyecto de principio a fin.
 
 ## Operating Context
 
 - El sitio es estático (sin backend, sin base de datos, sin servicios de formularios)
 - La página de contacto entrega el mensaje al cliente de correo del visitante (mailto)
-- SEO local targeting: "desarrollo web Ipiales", "consultoría técnica Nariño"
+- SEO nacional: "desarrollo web Colombia", "software a la medida Colombia". No se publica ciudad ni dirección
 - Bilingual: español primario, inglés a paridad
-- Mercado regional y cross-border, no global genérico
+- Mercado nacional (Colombia), no global genérico
 
 ## Capabilities and Constraints
 

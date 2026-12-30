@@ -21,7 +21,7 @@ export function Preloader({ dict }: PreloaderProps) {
       {
         id: 1,
         line1: dict?.based_in || "BASED IN",
-        line2: dict?.location || "IPIALES, COLOMBIA",
+        line2: dict?.location || "COLOMBIA",
         className:
           "top-[15%] left-[5%] md:top-[20%] md:left-[10%] items-start text-left",
         start: 100,
@@ -39,7 +39,7 @@ export function Preloader({ dict }: PreloaderProps) {
       {
         id: 3,
         line1: dict?.based_in || "BASED IN",
-        line2: dict?.location || "IPIALES, COLOMBIA",
+        line2: dict?.location || "COLOMBIA",
         className:
           "top-[50%] left-[5%] md:left-[10%] -translate-y-1/2 items-start text-left",
         start: 900,
@@ -57,7 +57,7 @@ export function Preloader({ dict }: PreloaderProps) {
       {
         id: 5,
         line1: dict?.based_in || "BASED IN",
-        line2: dict?.location || "IPIALES, COLOMBIA",
+        line2: dict?.location || "COLOMBIA",
         className:
           "top-[50%] right-[5%] md:right-[10%] -translate-y-1/2 items-end text-right",
         start: 1100,
@@ -66,7 +66,7 @@ export function Preloader({ dict }: PreloaderProps) {
       {
         id: 6,
         line1: dict?.based_in || "BASED IN",
-        line2: dict?.location || "IPIALES, COLOMBIA",
+        line2: dict?.location || "COLOMBIA",
         className:
           "bottom-[10%] left-1/2 -translate-x-1/2 items-center text-center",
         start: 700,
@@ -165,7 +165,7 @@ export function Preloader({ dict }: PreloaderProps) {
               Hidden below md: the six labels are corner-anchored with no
               max-width, sized for desktop's spare horizontal room. On a
               narrow phone several of them (especially the mirrored pair at
-              top-[50%] left/right, both "BASED IN / IPIALES, COLOMBIA")
+              top-[50%] left/right, both "BASED IN / COLOMBIA")
               run wide enough to cross through each other and through the
               centered wordmark itself. There isn't a safe width to clamp
               them to that works down to the narrowest phones, so the
