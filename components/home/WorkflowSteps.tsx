@@ -15,7 +15,7 @@ const steps = [
     dictKey: "requirements",
     title: "Requirements",
     description:
-      "We sit down with you — in Ipiales, over video, wherever — to understand the actual business problem before writing anything.",
+      "We sit down with you — in person, over video, wherever — to understand the actual business problem before writing anything.",
     color: "var(--bg-primary)",
     textColor: "var(--text-primary)",
   },

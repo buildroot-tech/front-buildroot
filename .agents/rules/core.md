@@ -12,10 +12,10 @@ they're the ones kept current session to session. This file should not.
 
 ## Project Identity
 
-- **Company**: buildroot_, a software studio in Ipiales, Nariño, Colombia.
+- **Company**: buildroot_, a software studio in Colombia.
 - **Services**: Web development, technical consulting, SaaS products.
-- **Market**: Local and cross-border — Ipiales, Pasto, all of Nariño, and
-  northern Ecuador (Tulcán, Carchi, Ibarra, Imbabura).
+- **Market**: All of Colombia. The site names no city, department or street
+  address; the coordinates in the hero and footer stay.
 - **Style**: Editorial — serif statements over a per-route colour field, mono
   reserved for labels and metadata. Not the brutalist system this file used
   to describe; that was tried and dropped before launch (see the design

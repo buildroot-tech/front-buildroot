@@ -22,11 +22,11 @@ export async function generateMetadata({
 
   // Was a static English block with no alternates — on the Spanish page that
   // meant an English description and no canonical. The location is stated
-  // here on purpose: a contact page is a strong local-search signal.
+  // here on purpose: a contact page is a strong search signal.
   const suffix =
     lang === "es"
-      ? " Estudio de software en Ipiales, Nariño."
-      : " Software studio in Ipiales, Nariño, Colombia.";
+      ? " Estudio de software en Colombia."
+      : " Software studio in Colombia.";
 
   return {
     title: dict.contact.title,
